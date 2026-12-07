@@ -1,0 +1,18 @@
+НАЧНИ ЗДЕСЬ
+
+САЙТ:
+1) Открой папку site в VS Code.
+2) Открой index.html через Live Server.
+3) Войди существующим Firebase аккаунтом.
+
+МОБИЛЬНОЕ ПРИЛОЖЕНИЕ:
+1) Установи Node.js 22.13+ и Expo Go на телефон.
+2) Открой папку mobile в VS Code.
+3) В терминале выполни: npm install
+4) Затем: npx expo install --fix
+5) Затем: npx expo start
+6) Отсканируй QR-код через Expo Go.
+
+Firebase Authentication и Realtime Database должны быть включены.
+Правила базы находятся в firebase-database-rules.json.
+Подробности — README_RU.md.

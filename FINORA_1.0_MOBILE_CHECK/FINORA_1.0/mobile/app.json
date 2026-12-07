@@ -1,0 +1,22 @@
+{
+  "expo": {
+    "name": "FINORA",
+    "slug": "finora-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "backgroundColor": "#10121b"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "app.finora.mobile"
+    },
+    "android": {
+      "package": "app.finora.mobile",
+      "adaptiveIcon": {
+        "backgroundColor": "#10121b"
+      }
+    }
+  }
+}
